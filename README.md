@@ -34,6 +34,15 @@ Personal GitHub Pages homepage for Robert Song, available at
 - Event-scoped custom dimensions are registered for `app_name`, `app_category`,
   `destination_type`, `section`, and `menu_location`.
 
+During a check on the live homepage, the [GA4 Realtime overview](https://analytics.google.com/analytics/web/#/a396550436p559873310/realtime/overview)
+showed the following event counts in its 30-minute window:
+
+| Event | Count |
+| --- | ---: |
+| `page_view` | 2 |
+| `app_link_click` | 1 |
+| `navigation_click` | 1 |
+
 ## Deploy
 
 GitHub Pages is configured to publish from the `main` branch and repository root
