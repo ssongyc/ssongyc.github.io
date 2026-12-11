@@ -25,6 +25,7 @@ Personal GitHub Pages homepage for Robert Song, available at
   stream `16170527815`).
 - Measurement ID: `G-K69VCLRJP0`.
 - Collection runs only on `ssongyc.github.io`; local and preview hosts are disabled.
+- `analytics_storage` defaults to `granted` before the first measurement command.
 - Standard page views are enabled. Enhanced measurement is disabled to avoid
   duplicate outbound-link events.
 - `app_link_click` records portfolio link clicks with the app name, category,
