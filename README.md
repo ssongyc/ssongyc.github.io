@@ -43,6 +43,11 @@ showed the following event counts in its 30-minute window:
 | `app_link_click` | 1 |
 | `navigation_click` | 1 |
 
+After GitHub Pages deployed commit `3caa467`, a separate check on the live
+homepage recorded one `page_view` from opening the homepage, one
+`navigation_click` from selecting the Apps menu, and one `app_link_click`
+from selecting the World Movie Trailer Website link in GA4 Realtime.
+
 ## Deploy
 
 GitHub Pages is configured to publish from the `main` branch and repository root
