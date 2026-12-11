@@ -48,6 +48,10 @@ homepage recorded one `page_view` from opening the homepage, one
 `navigation_click` from selecting the Apps menu, and one `app_link_click`
 from selecting the World Movie Trailer Website link in GA4 Realtime.
 
+After GitHub Pages deployed commit `b2b6302`, the same three actions were
+repeated on the live homepage. GA4 Realtime counts for `page_view`,
+`app_link_click`, and `navigation_click` each increased from 1 to 2.
+
 ## Deploy
 
 GitHub Pages is configured to publish from the `main` branch and repository root
